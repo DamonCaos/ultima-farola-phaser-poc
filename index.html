@@ -1,30 +1,15 @@
 <!doctype html>
-<html lang="es"><head><meta charset="utf-8">
+<html lang="es"><head>
+  <script src="./vendor/phaser.min.js"></script>
+<meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,user-scalable=no">
-<meta http-equiv="Cache-Control" content="no-cache, must-revalidate">
-<title>Última farola · Chatarra y sangre · Phaser 2.0</title>
-<meta name="description" content="Juego de supervivencia contra zombis. Defiende la última farola, recoge chatarra y monta tu build en doce oleadas. Versión Phaser 2.0.">
-<link rel="icon" href="assets/zom-ms0.png">
-<style>html,body{margin:0;height:100%;background:#080e18;color:#edf3fa;font-family:system-ui,sans-serif}#menu{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;text-align:center;z-index:20}#menu h1{color:#ffca76;margin:0}</style>
-  <script type="module" crossorigin src="./assets/index-DBIFMG4A.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-CRgDW7z5.css">
+<title>Última farola · vista previa: la bomba (oleada 4)</title>
+<meta name="claude:search" content="Juego de supervivencia contra zombis visto desde arriba, para móvil y PC. Defiendes la última farola encendida de una calle nocturna: te mueves, disparas automáticamente, recoges chatarra para mantener la luz y eliges mejoras entre oleadas. Estilo arcade oscuro con pixel art, tipo roguelite de hordas o bullet heaven.">
+<meta name="description" content="Juego de supervivencia contra zombis visto desde arriba. Defiende la última farola, dispara automáticamente y elige mejoras entre oleadas.">
+<link rel="icon" href="assets/sprites/zom.png">
+  <script type="module" crossorigin src="./assets/index-oe1crdDt.js"></script>
 </head><body>
-<div id="game"></div><div id="hud"></div>
+<canvas id="c"></canvas><div id="hud"></div>
 <button id="pz" aria-label="Pausa">II</button>
-<!-- Carcasa del menú en el propio HTML: si el bundle tarda o una
-     versión vieja cacheada no arranca, nunca se ve una pantalla sin
-     menú ni sin versión. El juego la sustituye al llegar a home(). -->
-<div id="menu">
-<div class="kicker">Última farola // Chatarra y sangre · Phaser 2.0</div>
-<h1>Chatarra<br>y sangre</h1>
-<p id="boot-msg">Cargando la farola…</p>
-</div>
-<script>
-setTimeout(function () {
-  if (!window.__farolaBooted) {
-    var m = document.getElementById('boot-msg');
-    if (m) m.textContent = 'Esto tarda más de lo normal. Puede que el navegador tenga guardada una versión antigua: recarga la página o ábrela en una pestaña de incógnito. Si ves «Phaser 2.0» arriba, es la versión nueva.';
-  }
-}, 7000);
-</script>
+<div id="menu"></div>
 </body></html>
